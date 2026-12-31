@@ -1,0 +1,39 @@
+body {
+    font-family: Arial, sans-serif;
+    background: lightgray;
+    margin: 20px;
+}
+
+h1 {
+    text-align: center;
+    text-decoration: underline;
+    color: blue;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.card {
+    background: white;
+    border: 2px solid blue;
+    border-radius: 10px;
+    padding: 15px;
+    width: 200px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+input,
+select,
+button {
+    padding: 8px;
+}
+
+
